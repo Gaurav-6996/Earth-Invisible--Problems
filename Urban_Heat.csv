@@ -1,0 +1,181 @@
+Record_ID,City_ID,City,State,Year,Season,Avg_Urban_Temp_C,Avg_Rural_Temp_C,LST_Index,UHI_Intensity_C
+H0001,C01,Pune,Maharashtra,2021,Summer,41.72,37.3,45.64,4.42
+H0002,C01,Pune,Maharashtra,2021,Monsoon,33.52,28.41,35.83,5.11
+H0003,C01,Pune,Maharashtra,2021,Winter,28.27,24.53,32.19,3.74
+H0004,C01,Pune,Maharashtra,2022,Summer,42.05,37.82,43.73,4.23
+H0005,C01,Pune,Maharashtra,2022,Monsoon,33.45,28.48,35.79,4.97
+H0006,C01,Pune,Maharashtra,2022,Winter,29.51,24.77,31.63,4.74
+H0007,C01,Pune,Maharashtra,2023,Summer,43.88,38.2,45.8,5.68
+H0008,C01,Pune,Maharashtra,2023,Monsoon,32.6,28.66,35.94,3.94
+H0009,C01,Pune,Maharashtra,2023,Winter,29.83,24.76,33.44,5.07
+H0010,C01,Pune,Maharashtra,2024,Summer,44.19,38.61,47.86,5.58
+H0011,C01,Pune,Maharashtra,2024,Monsoon,33.24,28.89,35.41,4.35
+H0012,C01,Pune,Maharashtra,2024,Winter,29.65,24.21,33.49,5.44
+H0013,C01,Pune,Maharashtra,2025,Summer,42.47,37.87,45.1,4.6
+H0014,C01,Pune,Maharashtra,2025,Monsoon,35.04,29.94,37.81,5.1
+H0015,C01,Pune,Maharashtra,2025,Winter,29.04,24.37,33.01,4.67
+H0016,C02,Mumbai,Maharashtra,2021,Summer,41.47,38.86,45.35,2.61
+H0017,C02,Mumbai,Maharashtra,2021,Monsoon,34.33,29.47,36.97,4.86
+H0018,C02,Mumbai,Maharashtra,2021,Winter,28.69,24.82,31.86,3.87
+H0019,C02,Mumbai,Maharashtra,2022,Summer,40.95,38.05,43.22,2.9
+H0020,C02,Mumbai,Maharashtra,2022,Monsoon,33.07,29.73,36.25,3.34
+H0021,C02,Mumbai,Maharashtra,2022,Winter,28.6,25.54,31.78,3.06
+H0022,C02,Mumbai,Maharashtra,2023,Summer,43.89,38.59,45.83,5.3
+H0023,C02,Mumbai,Maharashtra,2023,Monsoon,35.11,29.89,38.97,5.22
+H0024,C02,Mumbai,Maharashtra,2023,Winter,29.71,25.38,32.75,4.33
+H0025,C02,Mumbai,Maharashtra,2024,Summer,44.02,39.28,45.6,4.74
+H0026,C02,Mumbai,Maharashtra,2024,Monsoon,35.41,30.36,38.6,5.05
+H0027,C02,Mumbai,Maharashtra,2024,Winter,29.97,25,32.45,4.97
+H0028,C02,Mumbai,Maharashtra,2025,Summer,42.96,39.2,46.1,3.76
+H0029,C02,Mumbai,Maharashtra,2025,Monsoon,34.23,30.62,38.17,3.61
+H0030,C02,Mumbai,Maharashtra,2025,Winter,31.15,25.41,34.61,5.74
+H0031,C03,Nagpur,Maharashtra,2021,Summer,47.9,42.58,51.6,5.32
+H0032,C03,Nagpur,Maharashtra,2021,Monsoon,37.63,33.38,40.8,4.25
+H0033,C03,Nagpur,Maharashtra,2021,Winter,34.75,29.37,38.24,5.38
+H0034,C03,Nagpur,Maharashtra,2022,Summer,48.35,42.6,50.15,5.75
+H0035,C03,Nagpur,Maharashtra,2022,Monsoon,37.36,33.73,39.67,3.63
+H0036,C03,Nagpur,Maharashtra,2022,Winter,33.67,29.02,36.91,4.65
+H0037,C03,Nagpur,Maharashtra,2023,Summer,47.74,42.73,49.83,5.01
+H0038,C03,Nagpur,Maharashtra,2023,Monsoon,38.14,33.71,39.82,4.43
+H0039,C03,Nagpur,Maharashtra,2023,Winter,35.06,29.48,38.11,5.58
+H0040,C03,Nagpur,Maharashtra,2024,Summer,48.05,43,51.71,5.05
+H0041,C03,Nagpur,Maharashtra,2024,Monsoon,39.37,34.06,40.93,5.31
+H0042,C03,Nagpur,Maharashtra,2024,Winter,34.4,29.35,36.9,5.05
+H0043,C03,Nagpur,Maharashtra,2025,Summer,48.99,43.32,52.01,5.67
+H0044,C03,Nagpur,Maharashtra,2025,Monsoon,40.93,34.54,44.23,6.39
+H0045,C03,Nagpur,Maharashtra,2025,Winter,34.6,30.27,36.59,4.33
+H0046,C04,Nashik,Maharashtra,2021,Summer,40.99,36.71,44.74,4.28
+H0047,C04,Nashik,Maharashtra,2021,Monsoon,33,27.99,34.65,5.01
+H0048,C04,Nashik,Maharashtra,2021,Winter,27.83,24.32,29.58,3.51
+H0049,C04,Nashik,Maharashtra,2022,Summer,40.95,37.46,43.16,3.49
+H0050,C04,Nashik,Maharashtra,2022,Monsoon,33.16,28.25,36.01,4.91
+H0051,C04,Nashik,Maharashtra,2022,Winter,28.16,23.75,31.45,4.41
+H0052,C04,Nashik,Maharashtra,2023,Summer,41.51,37.39,43.31,4.12
+H0053,C04,Nashik,Maharashtra,2023,Monsoon,33.09,28.28,35.04,4.81
+H0054,C04,Nashik,Maharashtra,2023,Winter,29.07,24.19,30.84,4.88
+H0055,C04,Nashik,Maharashtra,2024,Summer,41.85,37.92,45.76,3.93
+H0056,C04,Nashik,Maharashtra,2024,Monsoon,34.18,28.82,37.06,5.36
+H0057,C04,Nashik,Maharashtra,2024,Winter,28.7,23.79,32.58,4.91
+H0058,C04,Nashik,Maharashtra,2025,Summer,43.75,38.14,47.46,5.61
+H0059,C04,Nashik,Maharashtra,2025,Monsoon,32.72,28.69,35.75,4.03
+H0060,C04,Nashik,Maharashtra,2025,Winter,30.07,24.41,33.82,5.66
+H0061,C05,Delhi,Delhi,2021,Summer,44.34,40.32,47.79,4.02
+H0062,C05,Delhi,Delhi,2021,Monsoon,36.77,31.23,39.33,5.54
+H0063,C05,Delhi,Delhi,2021,Winter,30.85,27.2,33.91,3.65
+H0064,C05,Delhi,Delhi,2022,Summer,45.77,40.62,47.69,5.15
+H0065,C05,Delhi,Delhi,2022,Monsoon,37.82,31.96,39.86,5.86
+H0066,C05,Delhi,Delhi,2022,Winter,30.37,26.69,33.47,3.68
+H0067,C05,Delhi,Delhi,2023,Summer,46.25,40.99,48.33,5.26
+H0068,C05,Delhi,Delhi,2023,Monsoon,37.12,31.73,39.86,5.39
+H0069,C05,Delhi,Delhi,2023,Winter,32.14,27.95,35.38,4.19
+H0070,C05,Delhi,Delhi,2024,Summer,46.1,40.93,49.39,5.17
+H0071,C05,Delhi,Delhi,2024,Monsoon,38.91,32.27,40.73,6.64
+H0072,C05,Delhi,Delhi,2024,Winter,33,27.06,35.95,5.94
+H0073,C05,Delhi,Delhi,2025,Summer,45.44,40.95,47.15,4.49
+H0074,C05,Delhi,Delhi,2025,Monsoon,37.47,32.69,39.78,4.78
+H0075,C05,Delhi,Delhi,2025,Winter,32.59,27.39,34.26,5.2
+H0076,C06,Bengaluru,Karnataka,2021,Summer,37.8,35.02,41.3,2.78
+H0077,C06,Bengaluru,Karnataka,2021,Monsoon,29.68,25.68,33.38,4
+H0078,C06,Bengaluru,Karnataka,2021,Winter,25.67,21.68,27.98,3.99
+H0079,C06,Bengaluru,Karnataka,2022,Summer,39.54,34.98,43.53,4.56
+H0080,C06,Bengaluru,Karnataka,2022,Monsoon,30.64,26.37,33.97,4.27
+H0081,C06,Bengaluru,Karnataka,2022,Winter,24.62,21.64,27.53,2.98
+H0082,C06,Bengaluru,Karnataka,2023,Summer,39.41,35.91,42.64,3.5
+H0083,C06,Bengaluru,Karnataka,2023,Monsoon,30.43,26,32.17,4.43
+H0084,C06,Bengaluru,Karnataka,2023,Winter,26.81,21.8,29.18,5.01
+H0085,C06,Bengaluru,Karnataka,2024,Summer,41.07,35.74,44.89,5.33
+H0086,C06,Bengaluru,Karnataka,2024,Monsoon,30.52,26.22,32.4,4.3
+H0087,C06,Bengaluru,Karnataka,2024,Winter,28.3,22.63,31.15,5.67
+H0088,C06,Bengaluru,Karnataka,2025,Summer,40.96,36.13,44.02,4.83
+H0089,C06,Bengaluru,Karnataka,2025,Monsoon,31.67,26.23,33.49,5.44
+H0090,C06,Bengaluru,Karnataka,2025,Winter,28.12,22.61,31.39,5.51
+H0091,C07,Hyderabad,Telangana,2021,Summer,42.83,39.44,44.99,3.39
+H0092,C07,Hyderabad,Telangana,2021,Monsoon,33.66,30.83,37.5,2.83
+H0093,C07,Hyderabad,Telangana,2021,Winter,29.95,26.56,32.44,3.39
+H0094,C07,Hyderabad,Telangana,2022,Summer,44.5,40.12,47.29,4.38
+H0095,C07,Hyderabad,Telangana,2022,Monsoon,35.79,31.68,39.77,4.11
+H0096,C07,Hyderabad,Telangana,2022,Winter,30.46,27.1,34.29,3.36
+H0097,C07,Hyderabad,Telangana,2023,Summer,45.07,39.9,47.52,5.17
+H0098,C07,Hyderabad,Telangana,2023,Monsoon,37.11,31.81,40.62,5.3
+H0099,C07,Hyderabad,Telangana,2023,Winter,31.04,27.21,32.74,3.83
+H0100,C07,Hyderabad,Telangana,2024,Summer,44.13,40.42,47.37,3.71
+H0101,C07,Hyderabad,Telangana,2024,Monsoon,37.16,31.36,40.26,5.8
+H0102,C07,Hyderabad,Telangana,2024,Winter,31.03,27.43,34.69,3.6
+H0103,C07,Hyderabad,Telangana,2025,Summer,45.98,41.23,49,4.75
+H0104,C07,Hyderabad,Telangana,2025,Monsoon,35.97,32.04,38.73,3.93
+H0105,C07,Hyderabad,Telangana,2025,Winter,30.96,27.1,33.38,3.86
+H0106,C08,Chennai,Tamil Nadu,2021,Summer,41.65,38.98,43.49,2.67
+H0107,C08,Chennai,Tamil Nadu,2021,Monsoon,35.09,31.06,39,4.03
+H0108,C08,Chennai,Tamil Nadu,2021,Winter,29.33,25.92,32.1,3.41
+H0109,C08,Chennai,Tamil Nadu,2022,Summer,42.7,39.61,45.8,3.09
+H0110,C08,Chennai,Tamil Nadu,2022,Monsoon,34.77,30.34,37.9,4.43
+H0111,C08,Chennai,Tamil Nadu,2022,Winter,28.74,25.76,32.19,2.98
+H0112,C08,Chennai,Tamil Nadu,2023,Summer,43,39.81,46.99,3.19
+H0113,C08,Chennai,Tamil Nadu,2023,Monsoon,35.18,30.33,39.14,4.85
+H0114,C08,Chennai,Tamil Nadu,2023,Winter,29.46,26.05,31.26,3.41
+H0115,C08,Chennai,Tamil Nadu,2024,Summer,43.32,39.8,46.55,3.52
+H0116,C08,Chennai,Tamil Nadu,2024,Monsoon,35.09,30.51,39.08,4.58
+H0117,C08,Chennai,Tamil Nadu,2024,Winter,31.78,26.92,34.05,4.86
+H0118,C08,Chennai,Tamil Nadu,2025,Summer,45.22,40.37,47.79,4.85
+H0119,C08,Chennai,Tamil Nadu,2025,Monsoon,36.57,30.78,39.19,5.79
+H0120,C08,Chennai,Tamil Nadu,2025,Winter,30.79,26.35,33.33,4.44
+H0121,C09,Kolkata,West Bengal,2021,Summer,43.6,39.09,47.02,4.51
+H0122,C09,Kolkata,West Bengal,2021,Monsoon,32.79,29.11,35.49,3.68
+H0123,C09,Kolkata,West Bengal,2021,Winter,27.9,24.62,31.3,3.28
+H0124,C09,Kolkata,West Bengal,2022,Summer,42.65,38.44,44.69,4.21
+H0125,C09,Kolkata,West Bengal,2022,Monsoon,32.74,29.29,36.68,3.45
+H0126,C09,Kolkata,West Bengal,2022,Winter,31.05,25.74,33.77,5.31
+H0127,C09,Kolkata,West Bengal,2023,Summer,43.05,38.59,45.69,4.46
+H0128,C09,Kolkata,West Bengal,2023,Monsoon,33.77,30.47,36.49,3.3
+H0129,C09,Kolkata,West Bengal,2023,Winter,29.02,25.14,32.36,3.88
+H0130,C09,Kolkata,West Bengal,2024,Summer,43.45,39.21,45.94,4.24
+H0131,C09,Kolkata,West Bengal,2024,Monsoon,35.49,30.19,39.22,5.3
+H0132,C09,Kolkata,West Bengal,2024,Winter,31.6,26.29,33.89,5.31
+H0133,C09,Kolkata,West Bengal,2025,Summer,44.27,39.65,46.41,4.62
+H0134,C09,Kolkata,West Bengal,2025,Monsoon,34.41,30.83,38.16,3.58
+H0135,C09,Kolkata,West Bengal,2025,Winter,31.01,25.87,34.16,5.14
+H0136,C10,Jaipur,Rajasthan,2021,Summer,46.73,42.47,49.76,4.26
+H0137,C10,Jaipur,Rajasthan,2021,Monsoon,36.43,32.48,38.31,3.95
+H0138,C10,Jaipur,Rajasthan,2021,Winter,32.71,28.78,35.91,3.93
+H0139,C10,Jaipur,Rajasthan,2022,Summer,44.67,41.63,47.96,3.04
+H0140,C10,Jaipur,Rajasthan,2022,Monsoon,35.68,32.67,37.21,3.01
+H0141,C10,Jaipur,Rajasthan,2022,Winter,33.97,29.23,36.35,4.74
+H0142,C10,Jaipur,Rajasthan,2023,Summer,46.07,42.12,49.51,3.95
+H0143,C10,Jaipur,Rajasthan,2023,Monsoon,37.07,33.55,39.01,3.52
+H0144,C10,Jaipur,Rajasthan,2023,Winter,33.14,28.38,36.55,4.76
+H0145,C10,Jaipur,Rajasthan,2024,Summer,45.57,42.26,47.28,3.31
+H0146,C10,Jaipur,Rajasthan,2024,Monsoon,38.13,34.1,41.55,4.03
+H0147,C10,Jaipur,Rajasthan,2024,Winter,33.44,29.19,35.45,4.25
+H0148,C10,Jaipur,Rajasthan,2025,Summer,47.35,42.27,50.79,5.08
+H0149,C10,Jaipur,Rajasthan,2025,Monsoon,38.75,33.89,40.35,4.86
+H0150,C10,Jaipur,Rajasthan,2025,Winter,35.34,29.78,37.57,5.56
+H0151,C11,Ahmedabad,Gujarat,2021,Summer,47.84,42.88,50.8,4.96
+H0152,C11,Ahmedabad,Gujarat,2021,Monsoon,39.11,33.6,42.25,5.51
+H0153,C11,Ahmedabad,Gujarat,2021,Winter,32.63,28.35,36.45,4.28
+H0154,C11,Ahmedabad,Gujarat,2022,Summer,46.74,42.15,49.32,4.59
+H0155,C11,Ahmedabad,Gujarat,2022,Monsoon,38.62,33.41,42.48,5.21
+H0156,C11,Ahmedabad,Gujarat,2022,Winter,32.61,28.67,34.6,3.94
+H0157,C11,Ahmedabad,Gujarat,2023,Summer,48.64,43.12,50.85,5.52
+H0158,C11,Ahmedabad,Gujarat,2023,Monsoon,40.12,34.04,43.74,6.08
+H0159,C11,Ahmedabad,Gujarat,2023,Winter,34.16,29.66,37.55,4.5
+H0160,C11,Ahmedabad,Gujarat,2024,Summer,49.04,42.79,52.36,6.25
+H0161,C11,Ahmedabad,Gujarat,2024,Monsoon,39.94,34.17,41.88,5.77
+H0162,C11,Ahmedabad,Gujarat,2024,Winter,36.01,29.39,39.85,6.62
+H0163,C11,Ahmedabad,Gujarat,2025,Summer,47.18,42.47,49.01,4.71
+H0164,C11,Ahmedabad,Gujarat,2025,Monsoon,40.7,34.29,42.73,6.41
+H0165,C11,Ahmedabad,Gujarat,2025,Winter,36,29.53,39.33,6.47
+H0166,C12,Indore,Madhya Pradesh,2021,Summer,42.68,38.55,45.45,4.13
+H0167,C12,Indore,Madhya Pradesh,2021,Monsoon,33.33,29.26,36.55,4.07
+H0168,C12,Indore,Madhya Pradesh,2021,Winter,29.7,25.45,33.1,4.25
+H0169,C12,Indore,Madhya Pradesh,2022,Summer,42.29,38.27,43.81,4.02
+H0170,C12,Indore,Madhya Pradesh,2022,Monsoon,34.09,29.38,38.07,4.71
+H0171,C12,Indore,Madhya Pradesh,2022,Winter,28.56,24.7,32.06,3.86
+H0172,C12,Indore,Madhya Pradesh,2023,Summer,42.98,38.5,46.31,4.48
+H0173,C12,Indore,Madhya Pradesh,2023,Monsoon,33.53,30,35.92,3.53
+H0174,C12,Indore,Madhya Pradesh,2023,Winter,30.18,25.7,31.69,4.48
+H0175,C12,Indore,Madhya Pradesh,2024,Summer,42.7,39.35,46.06,3.35
+H0176,C12,Indore,Madhya Pradesh,2024,Monsoon,35.43,29.68,37.85,5.75
+H0177,C12,Indore,Madhya Pradesh,2024,Winter,28.98,25.33,31.24,3.65
+H0178,C12,Indore,Madhya Pradesh,2025,Summer,45.74,39.67,48.16,6.07
+H0179,C12,Indore,Madhya Pradesh,2025,Monsoon,35.52,30.16,39.24,5.36
+H0180,C12,Indore,Madhya Pradesh,2025,Winter,30.33,25.83,32.86,4.5

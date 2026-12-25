@@ -1,0 +1,181 @@
+Record_ID,City_ID,City,State,Year,Season,PM2_5,PM10,NO2_Level,AQI,Air_Quality_Category
+A0001,C01,Pune,Maharashtra,2021,Summer,56,106,34.6,127,Moderate
+A0002,C01,Pune,Maharashtra,2021,Monsoon,35.9,64.4,21,84,Satisfactory
+A0003,C01,Pune,Maharashtra,2021,Winter,73.2,143.4,51.7,169,Poor
+A0004,C01,Pune,Maharashtra,2022,Summer,53.4,100.1,43.4,115,Moderate
+A0005,C01,Pune,Maharashtra,2022,Monsoon,33.5,55.7,26,78,Satisfactory
+A0006,C01,Pune,Maharashtra,2022,Winter,78.2,135.7,46.2,158,Poor
+A0007,C01,Pune,Maharashtra,2023,Summer,52.8,99.6,35.3,114,Moderate
+A0008,C01,Pune,Maharashtra,2023,Monsoon,40.2,71.9,28.3,96,Satisfactory
+A0009,C01,Pune,Maharashtra,2023,Winter,75.7,143.7,61.2,176,Poor
+A0010,C01,Pune,Maharashtra,2024,Summer,52,105.1,36.3,108,Moderate
+A0011,C01,Pune,Maharashtra,2024,Monsoon,37.9,77.4,26.4,80,Satisfactory
+A0012,C01,Pune,Maharashtra,2024,Winter,81.6,142.5,46.7,169,Poor
+A0013,C01,Pune,Maharashtra,2025,Summer,53.2,91,31.5,120,Moderate
+A0014,C01,Pune,Maharashtra,2025,Monsoon,36.8,65.8,30.1,81,Satisfactory
+A0015,C01,Pune,Maharashtra,2025,Winter,84.4,145.1,51.3,172,Poor
+A0016,C02,Mumbai,Maharashtra,2021,Summer,46.1,81.2,27.8,91,Satisfactory
+A0017,C02,Mumbai,Maharashtra,2021,Monsoon,31.2,57.2,19.1,66,Satisfactory
+A0018,C02,Mumbai,Maharashtra,2021,Winter,70.2,135.2,39.4,161,Poor
+A0019,C02,Mumbai,Maharashtra,2022,Summer,52.2,87.8,42.4,125,Moderate
+A0020,C02,Mumbai,Maharashtra,2022,Monsoon,31.8,56,25.2,77,Satisfactory
+A0021,C02,Mumbai,Maharashtra,2022,Winter,67.7,117.4,44.8,148,Moderate
+A0022,C02,Mumbai,Maharashtra,2023,Summer,53.6,96.3,36.9,124,Moderate
+A0023,C02,Mumbai,Maharashtra,2023,Monsoon,32.5,56.9,24.8,82,Satisfactory
+A0024,C02,Mumbai,Maharashtra,2023,Winter,74.6,139,43.4,162,Poor
+A0025,C02,Mumbai,Maharashtra,2024,Summer,54.2,94.7,34.2,116,Moderate
+A0026,C02,Mumbai,Maharashtra,2024,Monsoon,33.3,59.2,20.4,70,Satisfactory
+A0027,C02,Mumbai,Maharashtra,2024,Winter,70.7,141.8,51.5,159,Poor
+A0028,C02,Mumbai,Maharashtra,2025,Summer,58.5,108.2,33.7,129,Moderate
+A0029,C02,Mumbai,Maharashtra,2025,Monsoon,38.5,75,26.2,76,Satisfactory
+A0030,C02,Mumbai,Maharashtra,2025,Winter,75.2,135,55.9,166,Poor
+A0031,C03,Nagpur,Maharashtra,2021,Summer,53.5,109.4,39.1,111,Moderate
+A0032,C03,Nagpur,Maharashtra,2021,Monsoon,34.7,59.4,21.6,69,Satisfactory
+A0033,C03,Nagpur,Maharashtra,2021,Winter,73.4,129.5,44.2,170,Poor
+A0034,C03,Nagpur,Maharashtra,2022,Summer,52,96.7,35,126,Moderate
+A0035,C03,Nagpur,Maharashtra,2022,Monsoon,35.8,64.8,30.1,89,Satisfactory
+A0036,C03,Nagpur,Maharashtra,2022,Winter,85.8,150.4,51.6,191,Poor
+A0037,C03,Nagpur,Maharashtra,2023,Summer,63.4,118.7,45.7,133,Moderate
+A0038,C03,Nagpur,Maharashtra,2023,Monsoon,42.1,72.6,27.2,91,Satisfactory
+A0039,C03,Nagpur,Maharashtra,2023,Winter,83.1,145.2,48.6,184,Poor
+A0040,C03,Nagpur,Maharashtra,2024,Summer,57.5,108.2,34.3,126,Moderate
+A0041,C03,Nagpur,Maharashtra,2024,Monsoon,41.4,69.2,27,82,Satisfactory
+A0042,C03,Nagpur,Maharashtra,2024,Winter,77.9,159.4,50.4,178,Poor
+A0043,C03,Nagpur,Maharashtra,2025,Summer,58.7,112.9,45.7,131,Moderate
+A0044,C03,Nagpur,Maharashtra,2025,Monsoon,42,76.2,27.5,104,Moderate
+A0045,C03,Nagpur,Maharashtra,2025,Winter,93.5,190.4,54.9,209,Poor
+A0046,C04,Nashik,Maharashtra,2021,Summer,47.5,81.8,27.1,111,Moderate
+A0047,C04,Nashik,Maharashtra,2021,Monsoon,30.3,60.2,17.9,75,Satisfactory
+A0048,C04,Nashik,Maharashtra,2021,Winter,58.4,100.2,35,136,Moderate
+A0049,C04,Nashik,Maharashtra,2022,Summer,46.5,86.5,30.6,112,Moderate
+A0050,C04,Nashik,Maharashtra,2022,Monsoon,30.1,59.5,20.5,64,Satisfactory
+A0051,C04,Nashik,Maharashtra,2022,Winter,63.5,112.4,49.2,139,Moderate
+A0052,C04,Nashik,Maharashtra,2023,Summer,43.8,88,29.1,98,Satisfactory
+A0053,C04,Nashik,Maharashtra,2023,Monsoon,34.3,65.2,20.1,87,Satisfactory
+A0054,C04,Nashik,Maharashtra,2023,Winter,67.5,120.4,39.9,155,Poor
+A0055,C04,Nashik,Maharashtra,2024,Summer,48.8,90.9,39.9,115,Moderate
+A0056,C04,Nashik,Maharashtra,2024,Monsoon,30.3,53.8,18.9,74,Satisfactory
+A0057,C04,Nashik,Maharashtra,2024,Winter,61.4,115.3,47.8,144,Moderate
+A0058,C04,Nashik,Maharashtra,2025,Summer,47.4,93.8,27.6,113,Moderate
+A0059,C04,Nashik,Maharashtra,2025,Monsoon,31,56.1,24.5,60,Satisfactory
+A0060,C04,Nashik,Maharashtra,2025,Winter,65.8,127.6,50.4,147,Moderate
+A0061,C05,Delhi,Delhi,2021,Summer,116.4,217.3,72.8,249,Poor
+A0062,C05,Delhi,Delhi,2021,Monsoon,71.8,144.6,52.1,154,Poor
+A0063,C05,Delhi,Delhi,2021,Winter,158.1,320.8,94.2,345,Severe
+A0064,C05,Delhi,Delhi,2022,Summer,115.6,219,64.2,260,Severe
+A0065,C05,Delhi,Delhi,2022,Monsoon,85.8,161,65.1,198,Poor
+A0066,C05,Delhi,Delhi,2022,Winter,170.9,292.4,123.5,373,Severe
+A0067,C05,Delhi,Delhi,2023,Summer,117,227.5,97.1,265,Severe
+A0068,C05,Delhi,Delhi,2023,Monsoon,80.5,136.5,68.1,184,Poor
+A0069,C05,Delhi,Delhi,2023,Winter,156.2,315.3,126.7,339,Severe
+A0070,C05,Delhi,Delhi,2024,Summer,124.4,225.1,70.5,266,Severe
+A0071,C05,Delhi,Delhi,2024,Monsoon,88.7,146.5,57.7,191,Poor
+A0072,C05,Delhi,Delhi,2024,Winter,174.9,352.9,114.4,375,Severe
+A0073,C05,Delhi,Delhi,2025,Summer,131.5,240.8,81.2,284,Severe
+A0074,C05,Delhi,Delhi,2025,Monsoon,79.7,137.1,55.8,172,Poor
+A0075,C05,Delhi,Delhi,2025,Winter,193.2,346.8,139.9,421,Severe
+A0076,C06,Bengaluru,Karnataka,2021,Summer,37.7,72.2,22.7,95,Satisfactory
+A0077,C06,Bengaluru,Karnataka,2021,Monsoon,26.6,48.3,15.3,72,Satisfactory
+A0078,C06,Bengaluru,Karnataka,2021,Winter,59.4,112.2,33.9,136,Moderate
+A0079,C06,Bengaluru,Karnataka,2022,Summer,40.6,81.6,24.8,82,Satisfactory
+A0080,C06,Bengaluru,Karnataka,2022,Monsoon,26.7,49.1,19.2,49,Satisfactory
+A0081,C06,Bengaluru,Karnataka,2022,Winter,64.6,118.3,45.7,140,Moderate
+A0082,C06,Bengaluru,Karnataka,2023,Summer,43.4,81.3,25.9,88,Satisfactory
+A0083,C06,Bengaluru,Karnataka,2023,Monsoon,32.5,65.9,21.5,67,Satisfactory
+A0084,C06,Bengaluru,Karnataka,2023,Winter,64.8,117.5,36.1,133,Moderate
+A0085,C06,Bengaluru,Karnataka,2024,Summer,47.5,90.9,26.5,98,Satisfactory
+A0086,C06,Bengaluru,Karnataka,2024,Monsoon,29.5,56.6,16.4,56,Satisfactory
+A0087,C06,Bengaluru,Karnataka,2024,Winter,68.6,118.1,51.2,143,Moderate
+A0088,C06,Bengaluru,Karnataka,2025,Summer,43.1,75.3,33,104,Moderate
+A0089,C06,Bengaluru,Karnataka,2025,Monsoon,34.1,61.7,25.6,68,Satisfactory
+A0090,C06,Bengaluru,Karnataka,2025,Winter,63.8,128.1,35.3,129,Moderate
+A0091,C07,Hyderabad,Telangana,2021,Summer,44.7,74.2,27,101,Moderate
+A0092,C07,Hyderabad,Telangana,2021,Monsoon,32,64.2,25.4,67,Satisfactory
+A0093,C07,Hyderabad,Telangana,2021,Winter,64.3,115.9,46.8,135,Moderate
+A0094,C07,Hyderabad,Telangana,2022,Summer,50.1,90.9,35.9,109,Moderate
+A0095,C07,Hyderabad,Telangana,2022,Monsoon,32.1,65.1,25,63,Satisfactory
+A0096,C07,Hyderabad,Telangana,2022,Winter,74.6,137.6,61.1,170,Poor
+A0097,C07,Hyderabad,Telangana,2023,Summer,49.6,82.3,31.3,110,Moderate
+A0098,C07,Hyderabad,Telangana,2023,Monsoon,35.4,62.1,20.9,87,Satisfactory
+A0099,C07,Hyderabad,Telangana,2023,Winter,78.5,146,47.2,166,Poor
+A0100,C07,Hyderabad,Telangana,2024,Summer,46.8,94.3,27.4,105,Moderate
+A0101,C07,Hyderabad,Telangana,2024,Monsoon,33.8,63.3,25.2,83,Satisfactory
+A0102,C07,Hyderabad,Telangana,2024,Winter,69.3,114.6,41,161,Poor
+A0103,C07,Hyderabad,Telangana,2025,Summer,57.2,108,41.8,130,Moderate
+A0104,C07,Hyderabad,Telangana,2025,Monsoon,34,68.5,23,73,Satisfactory
+A0105,C07,Hyderabad,Telangana,2025,Winter,75.9,126.7,45.5,172,Poor
+A0106,C08,Chennai,Tamil Nadu,2021,Summer,41.8,79.1,26.1,90,Satisfactory
+A0107,C08,Chennai,Tamil Nadu,2021,Monsoon,29.9,53.6,22.9,62,Satisfactory
+A0108,C08,Chennai,Tamil Nadu,2021,Winter,65.7,120.9,49.2,155,Poor
+A0109,C08,Chennai,Tamil Nadu,2022,Summer,49.2,85.4,27.5,102,Moderate
+A0110,C08,Chennai,Tamil Nadu,2022,Monsoon,32.7,54.6,22.9,75,Satisfactory
+A0111,C08,Chennai,Tamil Nadu,2022,Winter,64.5,126.3,37.5,131,Moderate
+A0112,C08,Chennai,Tamil Nadu,2023,Summer,50.5,93.3,38.2,109,Moderate
+A0113,C08,Chennai,Tamil Nadu,2023,Monsoon,31.4,62.1,24.8,75,Satisfactory
+A0114,C08,Chennai,Tamil Nadu,2023,Winter,65.6,123.7,43.2,133,Moderate
+A0115,C08,Chennai,Tamil Nadu,2024,Summer,53.9,91.9,45,117,Moderate
+A0116,C08,Chennai,Tamil Nadu,2024,Monsoon,31.9,59.5,25.9,77,Satisfactory
+A0117,C08,Chennai,Tamil Nadu,2024,Winter,75,143.5,56.8,172,Poor
+A0118,C08,Chennai,Tamil Nadu,2025,Summer,48.5,89.5,29.9,119,Moderate
+A0119,C08,Chennai,Tamil Nadu,2025,Monsoon,38,63.3,28.9,95,Satisfactory
+A0120,C08,Chennai,Tamil Nadu,2025,Winter,67.9,127.5,56,137,Moderate
+A0121,C09,Kolkata,West Bengal,2021,Summer,77,136.2,63.7,180,Poor
+A0122,C09,Kolkata,West Bengal,2021,Monsoon,55.2,101.6,44.6,130,Moderate
+A0123,C09,Kolkata,West Bengal,2021,Winter,101.5,201.1,57,223,Poor
+A0124,C09,Kolkata,West Bengal,2022,Summer,72.2,122.6,41.4,163,Poor
+A0125,C09,Kolkata,West Bengal,2022,Monsoon,50.5,98,28.8,106,Moderate
+A0126,C09,Kolkata,West Bengal,2022,Winter,109.3,214.9,70.6,241,Poor
+A0127,C09,Kolkata,West Bengal,2023,Summer,84.6,160.4,52.4,173,Poor
+A0128,C09,Kolkata,West Bengal,2023,Monsoon,57.7,95.7,46.9,127,Moderate
+A0129,C09,Kolkata,West Bengal,2023,Winter,121.4,239.1,103.1,260,Severe
+A0130,C09,Kolkata,West Bengal,2024,Summer,85.1,154.1,59.1,189,Poor
+A0131,C09,Kolkata,West Bengal,2024,Monsoon,59.4,121.4,46.4,128,Moderate
+A0132,C09,Kolkata,West Bengal,2024,Winter,113,219.8,70.2,236,Poor
+A0133,C09,Kolkata,West Bengal,2025,Summer,80.6,142.3,51.5,169,Poor
+A0134,C09,Kolkata,West Bengal,2025,Monsoon,51.6,85.5,43.7,112,Moderate
+A0135,C09,Kolkata,West Bengal,2025,Winter,115.2,221.4,70.9,261,Severe
+A0136,C10,Jaipur,Rajasthan,2021,Summer,70.3,118.5,47.5,163,Poor
+A0137,C10,Jaipur,Rajasthan,2021,Monsoon,49.5,90.9,36.3,101,Moderate
+A0138,C10,Jaipur,Rajasthan,2021,Winter,103.8,180.9,86.4,229,Poor
+A0139,C10,Jaipur,Rajasthan,2022,Summer,70,129.9,43.3,145,Moderate
+A0140,C10,Jaipur,Rajasthan,2022,Monsoon,44.2,76.2,34.6,94,Satisfactory
+A0141,C10,Jaipur,Rajasthan,2022,Winter,88.7,180.7,72.3,204,Poor
+A0142,C10,Jaipur,Rajasthan,2023,Summer,77.5,133.3,51.8,176,Poor
+A0143,C10,Jaipur,Rajasthan,2023,Monsoon,50.1,85.7,39.8,103,Moderate
+A0144,C10,Jaipur,Rajasthan,2023,Winter,94.6,176.4,68.9,208,Poor
+A0145,C10,Jaipur,Rajasthan,2024,Summer,66.6,133.3,41.9,136,Moderate
+A0146,C10,Jaipur,Rajasthan,2024,Monsoon,53.5,108.7,43.3,125,Moderate
+A0147,C10,Jaipur,Rajasthan,2024,Winter,106.2,198.6,61.2,229,Poor
+A0148,C10,Jaipur,Rajasthan,2025,Summer,72.6,127.3,55.7,158,Poor
+A0149,C10,Jaipur,Rajasthan,2025,Monsoon,46.7,81.2,35.3,92,Satisfactory
+A0150,C10,Jaipur,Rajasthan,2025,Winter,113.3,209.4,78.7,248,Poor
+A0151,C11,Ahmedabad,Gujarat,2021,Summer,72.8,130.2,54.8,161,Poor
+A0152,C11,Ahmedabad,Gujarat,2021,Monsoon,44.6,89.3,35.2,102,Moderate
+A0153,C11,Ahmedabad,Gujarat,2021,Winter,104,207.7,79.3,235,Poor
+A0154,C11,Ahmedabad,Gujarat,2022,Summer,73.2,140.7,53.8,166,Poor
+A0155,C11,Ahmedabad,Gujarat,2022,Monsoon,44.9,89.9,36.4,87,Satisfactory
+A0156,C11,Ahmedabad,Gujarat,2022,Winter,106.6,181.4,69.3,238,Poor
+A0157,C11,Ahmedabad,Gujarat,2023,Summer,67.6,133.7,54.1,148,Moderate
+A0158,C11,Ahmedabad,Gujarat,2023,Monsoon,44.7,78.9,32.9,111,Moderate
+A0159,C11,Ahmedabad,Gujarat,2023,Winter,105.7,185.4,78.2,231,Poor
+A0160,C11,Ahmedabad,Gujarat,2024,Summer,78.7,133.2,61.3,173,Poor
+A0161,C11,Ahmedabad,Gujarat,2024,Monsoon,55.7,99.5,41.2,133,Moderate
+A0162,C11,Ahmedabad,Gujarat,2024,Winter,97.5,197.4,73.7,201,Poor
+A0163,C11,Ahmedabad,Gujarat,2025,Summer,73.6,142.3,42,163,Poor
+A0164,C11,Ahmedabad,Gujarat,2025,Monsoon,50.8,96.4,28.6,121,Moderate
+A0165,C11,Ahmedabad,Gujarat,2025,Winter,119.2,242.9,92.4,250,Poor
+A0166,C12,Indore,Madhya Pradesh,2021,Summer,54.9,91.1,30.6,116,Moderate
+A0167,C12,Indore,Madhya Pradesh,2021,Monsoon,35.7,69.9,27,78,Satisfactory
+A0168,C12,Indore,Madhya Pradesh,2021,Winter,70.9,145.3,48.1,154,Poor
+A0169,C12,Indore,Madhya Pradesh,2022,Summer,50.2,98.8,38.1,103,Moderate
+A0170,C12,Indore,Madhya Pradesh,2022,Monsoon,33.7,64.8,25.2,69,Satisfactory
+A0171,C12,Indore,Madhya Pradesh,2022,Winter,83.4,142.6,56.7,193,Poor
+A0172,C12,Indore,Madhya Pradesh,2023,Summer,54.5,103.8,36.5,114,Moderate
+A0173,C12,Indore,Madhya Pradesh,2023,Monsoon,41.6,75.5,34,85,Satisfactory
+A0174,C12,Indore,Madhya Pradesh,2023,Winter,74.2,123.4,55.3,159,Poor
+A0175,C12,Indore,Madhya Pradesh,2024,Summer,61.1,112.4,51.4,126,Moderate
+A0176,C12,Indore,Madhya Pradesh,2024,Monsoon,41.8,82,32.7,101,Moderate
+A0177,C12,Indore,Madhya Pradesh,2024,Winter,85.2,161.9,50.2,174,Poor
+A0178,C12,Indore,Madhya Pradesh,2025,Summer,63.4,120.2,50,138,Moderate
+A0179,C12,Indore,Madhya Pradesh,2025,Monsoon,37,62.9,28,80,Satisfactory
+A0180,C12,Indore,Madhya Pradesh,2025,Winter,78.2,144.4,44.5,173,Poor
