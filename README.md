@@ -21,3 +21,4 @@ An end-to-end environmental data analytics project analyzing *Water Scarcity, Ai
 - *Average AQI by Year:* Trend analysis tracking worsening air quality (2021–2025).
 - *Total Tree Loss by City:* Ranked analysis identifying cities with the highest deforestation.
 - *Urban vs. Rural Temperature:* Comparison demonstrating the Urban Heat Island effect across cities.
+## https://public.tableau.com/app/profile/gaurav.bhadane3265/viz/EarthsInvisibleProblemsDashboard/Dashboard1?publish=yes
